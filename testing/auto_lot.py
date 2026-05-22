@@ -81,8 +81,8 @@ def body_click():
 driver = webdriver.Chrome()
 driver.implicitly_wait(10)
 URL = "https://ompk.gpms.naumen.ru/fx/"
-USERNAME = input("Введите имя пользователя")
-PASSWORD = input("Введите пароль пользователя")
+USERNAME = input("Введите имя пользователя: ")
+PASSWORD = input("Введите пароль пользователя: ")
 purchase_name = "automatically created"
 
 try:
